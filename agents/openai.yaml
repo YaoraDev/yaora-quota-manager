@@ -1,0 +1,4 @@
+interface:
+  display_name: "额度快照预检"
+  short_description: "离线汇总脱敏的五小时和每周额度，查看刷新时间与到期提示"
+  default_prompt: "请用 $yaora-quota-manager 离线检查我提供的脱敏快照，列出 5 小时额度、周额度和即将到期的窗口。"

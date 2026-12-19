@@ -1,0 +1,14 @@
+# 仅允许明确列出的发布文件。新增文件须先审核并更新本清单。
+*
+!/.gitignore
+!/README.md
+!/HANDOFF.md
+!/SKILL.md
+!/agents/
+!/agents/openai.yaml
+!/examples/
+!/examples/demo.json
+!/scripts/
+!/scripts/quota.py
+!/tests/
+!/tests/test_quota.py

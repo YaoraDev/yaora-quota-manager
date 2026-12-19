@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "source": "codex",
+      "observed_at": "2030-01-01T11:58:00+08:00",
+      "five_hour": {"window_minutes": 300, "used_percent": 87.5, "resets_at": 1893472200},
+      "weekly": {"window_minutes": 10080, "used_percent": 25, "resets_at": "2030-01-06T10:00:00+08:00"}
+    },
+    {
+      "source": "antigravity",
+      "observed_at": "2030-01-01T03:56:00Z",
+      "five_hour": {"remaining_percent": 0, "resets_at": "2030-01-01T04:00:00Z"},
+      "weekly": {"remaining_percent": 62}
+    },
+    {
+      "source": "other",
+      "five_hour": {"remaining_percent": 100}
+    }
+  ]
+}
